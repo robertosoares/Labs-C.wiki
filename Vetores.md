@@ -6,7 +6,11 @@
 1. Solicitar ao usuário que busque um valor no vetor
 1. Verificar se o valor existe no vetor e informar ao usuário sua posição
 
-`
+```c
+#include <stdio.h>
+#include <conio.h>
+
+int main() {
 
 	int vetor[10], i = 0, vBusca;
 	
@@ -34,7 +38,8 @@
 			printf("O valor %d não existe na posição v[%d] do vetor \n", vBusca, i);
 		}
 	}
-	
+		
 	system("PAUSE");
 	return 0;
-`
+}
+```
