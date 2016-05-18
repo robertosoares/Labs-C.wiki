@@ -1,6 +1,13 @@
 #Falando sobre vetores
 
-´´´
+###Vetor
+1. Criar um vetor de 10 posições
+1. Solicitar ao usuário que povoe o vetor
+1. Solicitar ao usuário que busque um valor no vetor
+1. Verificar se o valor existe no vetor e informar ao usuário sua posição
+
+`
+
 	int vetor[10], i = 0, vBusca;
 	
 	//Solicitando a entrada de dados para o vetor
@@ -28,8 +35,6 @@
 		}
 	}
 	
-	
-	
 	system("PAUSE");
 	return 0;
-´´´
+`
